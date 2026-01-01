@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Login Form</title>
+    <link rel="stylesheet" href="">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            margin-top: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* flex-direction: row; */
+        }
+        .container{
+            display: flex;
+            align-items: left;
+            justify-content: center;
+            height: 500px;
+            width: 400px; 
+            border: 3px solid black;
+            border-radius: 10px;
+            background: linear-gradient(0deg, #e6e067, #ed0a0e);
+            
+        }
+        .input-box{
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .input-box input, button{
+            padding: 10px 20px;
+            border-radius: 50px;
+            background-color: transparent;
+            border: none;
+            border: 2px solid white;
+
+        }
+
+        .input-box button{
+            width: 100%;
+            background-color: #fff;
+        }
+        .a{
+            color: azure;
+        }
+
+        .profile-icon img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 5px solid gray;
+        }
+
+        .validate{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+
+        }
+        .checkbox{
+            display: flex;
+            gap: 5px;
+            align-items: center;
+        }
+        .checkbox p{
+            font-size: 14px;
+            color: rgb(243, 243, 243);
+        }
+        .forgot-pass a{
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+            margin-left:8px;
+        }
+        .acnt {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .acnt a{
+            text-decoration: none;
+            color: white;
+            text-align: center;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        form{
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+        .liner{
+            width: 100%;
+            height: 1px;
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form active="">
+                <div class="profile-icon">
+                    <img src="./image.png" alt="">
+                </div>
+
+               <div class="input-box">
+                    <input type="text" placeholder="Unsername">
+                    <input type="password" placeholder="Password">
+                    <button>Login</button>
+               </div>
+
+               <div class="validate">
+                    <div class="checkbox">
+                        <input type="checkbox">
+                        <p>Remember me</p>
+                    </div>
+                    <div class="forgot-pass">
+                        <a href="#">Forgot Password?</a>
+                    </div>
+               </div>
+               
+               <div class="liner"></div>
+
+               <div class="acnt">
+                <a href="#">Create Account</a>
+               </div>
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>
